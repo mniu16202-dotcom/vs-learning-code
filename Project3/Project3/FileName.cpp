@@ -32,7 +32,7 @@ int main()
 		return -1;
 	}
 	printf("open successfully");
-	fputc('a', stdout);
+	fputc('a', fp);
 	fclose(fp);
 	fp = NULL;
 	return 0;
